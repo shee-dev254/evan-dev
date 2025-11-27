@@ -1,0 +1,156 @@
+[
+  {
+    "id": "p1",
+    "title": "E-commerce Platform",
+    "category": "web",
+    "shortDesc": "Full-stack store with payments and admin dashboard.",
+    "longDesc": "Developed a performant e-commerce platform with product management, secure payments, order tracking, and an admin dashboard to manage inventory and analytics.",
+    "image": "https://source.unsplash.com/1000x700/?ecommerce,website",
+    "tags": ["React","Node","Stripe"],
+    "link": "#",
+    "date": "2024-06-10"
+  },
+  {
+    "id": "p2",
+    "title": "Brand Identity for Startup",
+    "category": "design",
+    "shortDesc": "Logo and full visual identity system.",
+    "longDesc": "Created a flexible brand system including logo, color palette, typography, and templates for social media and marketing materials.",
+    "image": "https://source.unsplash.com/1000x700/?brand,logo",
+    "tags": ["Illustrator","Figma","Branding"],
+    "link": "#",
+    "date": "2023-11-20"
+  },
+  {
+    "id": "p3",
+    "title": "Content Campaign — Social Growth",
+    "category": "content",
+    "shortDesc": "Social-first campaign that increased engagement.",
+    "longDesc": "Planned and executed a month-long content campaign focused on short-form video and community engagement that quadrupled interactions and followers.",
+    "image": "https://source.unsplash.com/1000x700/?social,content",
+    "tags": ["Content","Strategy","Analytics"],
+    "link": "#",
+    "date": "2024-02-05"
+  },
+  {
+    "id": "p4",
+    "title": "Analytics Dashboard",
+    "category": "web",
+    "shortDesc": "Interactive dashboard for business metrics.",
+    "longDesc": "Built an analytics dashboard with custom visualizations, filtering and export features to help stakeholders monitor KPIs.",
+    "image": "https://source.unsplash.com/1000x700/?analytics,dashboard",
+    "tags": ["D3","Python","Data"],
+    "link": "#",
+    "date": "2024-08-12"
+  },
+  {
+    "id": "p5",
+    "title": "Marketing Landing Page",
+    "category": "design",
+    "shortDesc": "High-converting landing page with A/B tests.",
+    "longDesc": "Designed and developed a landing page with clear hierarchy, fast performance, and A/B testing which improved conversion by 18%.",
+    "image": "https://source.unsplash.com/1000x700/?landing,page",
+    "tags": ["HTML","CSS","UX"],
+    "link": "#",
+    "date": "2023-09-18"
+  },
+  {
+    "id": "p6",
+    "title": "Educational Course Portal",
+    "category": "web",
+    "shortDesc": "Platform for online tutoring and courses.",
+    "longDesc": "Implemented a learning portal with course management, video lessons, quizzes, and user progress tracking for online tutoring.",
+    "image": "https://source.unsplash.com/1000x700/?education,learning",
+    "tags": ["LMS","Vue","Video"],
+    "link": "#",
+    "date": "2024-01-30"
+  }
+  ,
+  {
+    "id": "p7",
+    "title": "Virtual Assistant Automation",
+    "category": "web",
+    "shortDesc": "Automated workflows and virtual assistance tools.",
+    "longDesc": "Built an automation toolkit for repetitive admin tasks, integrating calendar scheduling, email templates, and lightweight CRM automation to save time for small businesses.",
+    "image": "https://source.unsplash.com/1000x700/?automation,assistant",
+    "gallery": [
+      "https://source.unsplash.com/1200x800/?automation",
+      "https://source.unsplash.com/1200x800/?workflow"
+    ],
+    "tags": ["Automation","Zapier","Scripting"],
+    "link": "#",
+    "date": "2024-05-15"
+  },
+  {
+    "id": "p8",
+    "title": "Business Analytics Dashboard",
+    "category": "web",
+    "shortDesc": "Interactive data visualizations and reports.",
+    "longDesc": "Designed dashboards with interactive charts and exportable reports to help stakeholders spot trends, driven by aggregated business data and automated pipelines.",
+    "image": "https://source.unsplash.com/1000x700/?dashboard,data",
+    "gallery": [
+      "https://source.unsplash.com/1200x800/?analytics",
+      "https://source.unsplash.com/1200x800/?charts",
+      "https://source.unsplash.com/1200x800/?dashboard"
+    ],
+    "tags": ["Python","D3","SQL"],
+    "link": "#",
+    "date": "2024-08-01"
+  },
+  {
+    "id": "p9",
+    "title": "Social Media Management Campaign",
+    "category": "content",
+    "shortDesc": "Growth campaign and community building.",
+    "longDesc": "Managed multi-channel posting, community engagement, and paid social ads for a brand, achieving higher retention and shareable creative formats.",
+    "image": "https://source.unsplash.com/1000x700/?social,media",
+    "gallery": [
+      "https://source.unsplash.com/1200x800/?social",
+      "https://source.unsplash.com/1200x800/?campaign"
+    ],
+    "tags": ["Social","Ads","Strategy"],
+    "link": "#",
+    "date": "2023-12-10"
+  },
+  {
+    "id": "p10",
+    "title": "Graphic Design & Collateral Pack",
+    "category": "design",
+    "shortDesc": "Brand collateral and social templates.",
+    "longDesc": "Delivered a set of print and digital assets, including business cards, social templates, and presentation designs that stay consistent with the brand tone.",
+    "image": "https://source.unsplash.com/1000x700/?graphic,design",
+    "gallery": [
+      "https://source.unsplash.com/1200x800/?design",
+      "https://source.unsplash.com/1200x800/?mockup"
+    ],
+    "tags": ["Photoshop","Illustrator","Figma"],
+    "link": "#",
+    "date": "2023-07-30"
+  },
+  {
+    "id": "p11",
+    "title": "Online Tutoring Platform",
+    "category": "web",
+    "shortDesc": "Platform that supports tutors and students.",
+    "longDesc": "Created a portal connecting tutors and learners, with booking, messaging, and progress tracking, optimized for mobile-first learners.",
+    "image": "https://source.unsplash.com/1000x700/?tutoring,online",
+    "gallery": [
+      "https://source.unsplash.com/1200x800/?learning",
+      "https://source.unsplash.com/1200x800/?students"
+    ],
+    "tags": ["Education","UX","Payments"],
+    "link": "#",
+    "date": "2024-03-22"
+  },
+  {
+    "id": "p12",
+    "title": "Research & Reports",
+    "category": "content",
+    "shortDesc": "Market research, whitepapers, and insights.",
+    "longDesc": "Conducted primary and secondary research and produced executive summaries and detailed reports used by stakeholders to make evidence-based decisions.",
+    "image": "https://source.unsplash.com/1000x700/?research,report",
+    "tags": ["Research","Writing","Analysis"],
+    "link": "#",
+    "date": "2024-04-10"
+  }
+]
